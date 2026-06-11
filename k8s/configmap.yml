@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: rdas-config
+  namespace: rdas
+data:
+  SPRING_PROFILES_ACTIVE: "prod"
+  DB_HOST: "rdas-mysql"
+  DB_PORT: "3306"
+  DB_NAME: "rdas_db"
